@@ -1,0 +1,90 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8; /* Cinza azulado bem clarinho */
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+
+input {
+    margin: 5px;
+    padding: 12px;
+    width: 160px;
+    border: 2px solid #ddd;
+    border-radius: 8px; /* Bordas arredondadas */
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s; /* Animação suave */
+}
+
+input:focus {
+    border-color: #8e44ad; /* Fica roxo quando você clica para digitar */
+}
+
+button {
+    padding: 12px 24px;
+    margin: 10px 5px;
+    background-color: #8e44ad; /* Roxo principal */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Sombra 3D */
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #732d91; /* Fica mais escuro no mouse */
+    transform: translateY(-2px); /* Efeitinho de pular para cima */
+}
+
+button:active {
+    transform: translateY(0); /* Volta pro lugar ao clicar */
+}
+
+#resultado, #mediaTurma {
+    margin-top: 20px;
+    font-size: 1.3em;
+    font-weight: bold;
+}
+
+
+h3 {
+    margin-top: 40px;
+    margin-bottom: 15px;
+    color: #2c3e50;
+    border-bottom: 2px solid #8e44ad;
+    padding-bottom: 5px;
+}
+
+ul#historico {
+    list-style-type: none; /* Tira as bolinhas pretas feias */
+    width: 100%;
+    max-width: 450px;
+}
+
+ul#historico li {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05); /* Sombra suave de cartão */
+    font-size: 1.1em;
+}
