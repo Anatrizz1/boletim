@@ -8,7 +8,7 @@ O projeto foi criado com foco em praticar lógica de programação, manipulaçã
 
 ## Demonstração
 
-> Projeto executado localmente via navegador (sem dependências externas).
+> link: [clique aqui e veja a demostração](https://anatrizz1.github.io/boletim/)
 
 ---
 
